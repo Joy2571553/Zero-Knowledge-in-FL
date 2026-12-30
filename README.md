@@ -202,20 +202,8 @@ However, inbound poisoning is not rejected because a range proof verifies the pe
 •	The implementation is an academic prototype, not productionready.
 •	ECG5000 beats come from one patient, so these results do not establish generalisation to new patients.
 
- 11. Repository Structure
-
-
-├── README.md
-├── Zero Knowledge in FL.ipynb
-├── client_distribution.png
-├── accuracy_curve.png
-├── confusion_matrices.png
-├── macro_f1_curve.png
-├── final_comparison.png
-├── overhead.png
     
-
- 12. Technologies Used
+ 11. Technologies Used
 
  Python
  Google Colab
@@ -227,7 +215,7 @@ However, inbound poisoning is not rejected because a range proof verifies the pe
  Scikitlearn
  gmpy2
 
- 13. Conclusion
+ 12. Conclusion
 
 This project investigates the integration of ZeroKnowledge Proofs and Oblivious Transfer into Federated Learning for ECG classification. The experimental results show that the ZKP based framework maintained classification performance close to Plain FedAvg while rejecting the tested invalid updates.The OT module provides a mechanism for private selection of training profiles. The experiments also demonstrate the computational and communication overhead associated with cryptographic techniques.
 
