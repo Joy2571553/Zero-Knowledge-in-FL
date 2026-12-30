@@ -1,0 +1,6 @@
+Method,Prove s/client,Verify s/client,Proof MB/client,OT ms/client,OT KB/client,Clipped %,Attacks rejected,Honest rejected,Aborted rounds
+Plain FedAvg,0.0,0.0,0.0,0.0,0.0,0.0,-,0,0
+FedAvg + ZKP,2.3376149801000023,4.931512593159997,2.688768,0.0,0.0,0.9820051413881746,-,0,0
+FedAvg + ZKP + OT,2.284565643219993,4.791860065679997,2.688768,4.1961877200026265,0.8515625,1.0102827763496143,-,0,0
+Plain FedAvg (attacked),0.0,0.0,0.0,0.0,0.0,0.0,-,0,0
+FedAvg + ZKP (attacked),2.2516248113400206,3.782958399759991,2.688768,0.0,0.0,0.26735218508997427,20/20,0,0
