@@ -100,17 +100,23 @@ These scenarios help compare model performance, cryptographic overhead, and inva
 
  6. Results and Visualizations
 
-![Client Data Distribution](results/client_distribution.png)
+ 6. Results and Visualizations
 
-![Accuracy Curve](results/accuracy_curve.png)
+ 1. Accuracy Curve
+![Accuracy Curve](accuracy_curve.png)
 
-![Confusion Matrices](results/confusion_matrices.png)
+ 2. Client Distribution
+![Client Distribution](client_distribution.png)
 
-![Macro F1score Curve](results/macro_f1_curve.png)
+ 3. Confusion Matrices
+![Confusion Matrices](confusion_matrices.png)
 
-![Final Performance Comparison](results/final_comparison.png)
+ 4. Final Performance Comparison
+![Final Comparison](final_comparison.png)
 
-![Cryptographic Overhead](results/overhead.png)
+ 5. Macro F1-score Curve
+![Macro F1-score](macro_f1_curve.png)
+
 
  7. Performance Evaluation
 
@@ -133,6 +139,9 @@ FedAvg + ZKP	90.40%	37.11%	87.48%
 FedAvg + ZKP + OT	90.40%	37.11%	87.48%
 Plain FedAvg (attacked)	1.07%	1.06%	0.17%
 FedAvg + ZKP (attacked)	89.87%	39.25%	87.48%
+
+
+
 
  8. Cryptographic Overhead Evaluation
 
@@ -180,33 +189,30 @@ However, inbound poisoning is not rejected because a range proof verifies the pe
 
  10. Security Considerations and Limitations
 
- The cryptographic design relies on discrete logarithm and DiffieHellman assumptions.
- Hash functions are modelled as random oracles.
- The server is assumed to be honestbutcurious and does not collude with clients.
- Secure communication channels and authentic public keys are assumed.
- There is no dropout recovery after pairwise masking.
- Colluding clients can weaken privacy.
- Differential Privacy (DP) is not implemented.
- Range proofs cannot detect all malicious updates.
- Client sizes are public and selfreported.
- All clients and the server are simulated in one process.
- The implementation is an academic prototype, not productionready.
- ECG5000 beats come from one patient, so these results do not establish generalisation to new patients.
+•	The cryptographic design relies on discrete logarithm and DiffieHellman assumptions.
+•	Hash functions are modelled as random oracles.
+•	The server is assumed to be honestbutcurious and does not collude with clients.
+•	Secure communication channels and authentic public keys are assumed.
+•	There is no dropout recovery after pairwise masking.
+•	Colluding clients can weaken privacy.
+•	Differential Privacy (DP) is not implemented.
+•	Range proofs cannot detect all malicious updates.
+•	Client sizes are public and selfreported.
+•	All clients and the server are simulated in one process.
+•	The implementation is an academic prototype, not productionready.
+•	ECG5000 beats come from one patient, so these results do not establish generalisation to new patients.
 
  11. Repository Structure
 
 
-
 ├── README.md
 ├── Zero Knowledge in FL.ipynb
-│
-└── results/
-    ├── client_distribution.png
-    ├── accuracy_curve.png
-    ├── confusion_matrices.png
-    ├── macro_f1_curve.png
-    ├── final_comparison.png
-    ├── overhead.png
+├── client_distribution.png
+├── accuracy_curve.png
+├── confusion_matrices.png
+├── macro_f1_curve.png
+├── final_comparison.png
+├── overhead.png
     
 
  12. Technologies Used
